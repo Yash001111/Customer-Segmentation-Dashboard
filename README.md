@@ -36,18 +36,6 @@ After performing clustering, customers are divided into these key segments:
 
 ---
 
-## 📓 Open in Google Colab
-
-You can open and execute the notebook directly in Google Colab using the badge below:
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPOSITORY_NAME/blob/main/Customer_Segmentation.ipynb)
-
-> 💡 Replace `YOUR_USERNAME` and `YOUR_REPOSITORY_NAME` with your actual GitHub username and repository name.  
-> Example:  
-> `https://colab.research.google.com/github/johndoe/customer-segmentation-dashboard/blob/main/Customer_Segmentation.ipynb`
-
----
-
 ## 📸 Dashboard Preview
 
 ![Customer Segmentation Dashboard](RFM_Analysis.jpeg)
